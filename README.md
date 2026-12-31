@@ -2,7 +2,7 @@
 
 A cohesive, production-ready pack of **150 transparent 64×64 pixel-art RPG icons** packaged for **Godot 4.x / 3.x**, including **9 ready-to-slice spritesheets** organized under `addons/spritearc_rpg_icons/`.
 
-![Preview Showcase](preview.png)
+![Preview Showcase](meta/preview.png)
 
 ## Want All 300+ Free Icons or Custom Icons?
 
